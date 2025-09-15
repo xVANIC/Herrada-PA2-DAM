@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <string name="app_name">El Lector Ávido</string>
+    <string name="titulo_formulario">Nuevo Libro</string>
+    <string name="label_isbn">ISBN</string>
+    <string name="label_titulo">Título</string>
+    <string name="label_autor">Autor</string>
+    <string name="label_editorial">Editorial</string>
+    <string name="label_anio">Año de Publicación</string>
+    <string name="label_genero">Género</string>
+    <string name="label_stock">Stock</string>
+    <string name="label_precio">Precio</string>
+    <string name="btn_guardar">Guardar Libro</string>
+    <string name="btn_actualizar">Actualizar Libro</string>
+</resources>
